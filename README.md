@@ -5,6 +5,7 @@
   <p>A small, beautifully designed macOS utility by Pavel Polyakov.</p>
   <p><a href="https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/latest"><strong>↓ Download for Mac</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases">Release notes</a> &nbsp;·&nbsp;
+  <a href="#support-the-creator">♡ Support</a> &nbsp;·&nbsp;
   <a href="#русский">Русский</a></p>
   <p>macOS 14+ · Apple Silicon & Intel · Version 1.5</p>
 </div>
