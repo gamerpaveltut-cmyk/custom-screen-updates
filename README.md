@@ -49,6 +49,12 @@ The checksum is for the DMG asset in release v1.5.
 
 </details>
 
+## Support the creator
+
+Custom Screen is free. If you enjoy it, you can optionally leave a one-time donation to help Pavel keep developing it.
+
+❤️ [Boosty](https://boosty.to/pavelpolyakov/donate) · [DonationAlerts](https://www.donationalerts.com/r/pavelpolyakov)
+
 ## Feedback
 
 Have an idea or found a bug? [Open an issue](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/issues). If you enjoy the app, a star helps others find it.
@@ -68,6 +74,10 @@ This repository contains public downloads and update metadata. It does not publi
 [**↓ Скачать для Mac**](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/latest)
 
 Требуется macOS 14 или новее. Поддерживаются Apple Silicon и Intel. Установите приложение из DMG, добавьте видео и пройдите подсказку по системной настройке заставки. При первом запуске macOS может предупредить об отсутствии нотариализации Apple. Скачивайте программу только из этого репозитория.
+
+**Поддержать автора.** Custom Screen бесплатен; если вам нравится приложение, можно добровольно поддержать его развитие.
+
+❤️ [Boosty](https://boosty.to/pavelpolyakov/donate) · [DonationAlerts](https://www.donationalerts.com/r/pavelpolyakov)
 
 [Сообщить об ошибке или предложить идею](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/issues)
 
