@@ -29,7 +29,7 @@ Mac screen savers don't have to be limited to the built-in collection. Custom Sc
 
 ## Download & set up
 
-1. Download the [Custom Screen 1.5 DMG](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/download/v1.5/Custom-Screen-1.5.dmg) or visit [the latest release](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/latest).
+1. Download the [Custom Screen 1.5 DMG](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/latest/download/Custom-Screen-1.5.dmg) or visit [the latest release](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/latest).
 2. Open the DMG, drag Custom Screen into Applications and launch it.
 3. Drop a local video onto a display, or click the add button.
 4. If the screen saver isn't applied yet, use **Set up** in the app and choose **Custom Screen** in macOS screen saver settings for the intended display. The app guides you through this one-time step.
@@ -40,13 +40,13 @@ Mac screen savers don't have to be limited to the built-in collection. Custom Sc
 **First launch:** this release is not notarized by Apple, so macOS can warn or refuse to open it. Download only from this official repository. See [Apple's guidance on safely opening apps](https://support.apple.com/en-us/102445). The optional Lock Screen action may request Accessibility permission; ordinary video assignment does not require that permission.
 
 <details>
-<summary>Verify the official 1.5 installer (SHA-256)</summary>
+<summary>Verify the official 1.5 (58) installer (SHA-256)</summary>
 
 ```
-1b65e3dca544ed1d937f8e21f4c76d260013b15c7d48a0ea0680c69cab2e9225
+19ba38263ed3eec183e623f05789cf6031f16b07a18b3a60ff8d898addc5e881
 ```
 
-The checksum is for the DMG asset in release v1.5.
+The checksum is for the DMG asset in release v1.5-b58.
 
 </details>
 
