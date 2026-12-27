@@ -29,24 +29,59 @@ Mac screen savers don't have to be limited to the built-in collection. Custom Sc
 
 ## Download & set up
 
-1. Download the [Custom Screen 1.5 DMG](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/latest/download/Custom-Screen-1.5.dmg) or visit [the latest release](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/latest).
+1. Download the [Custom Screen 1.5 DMG](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/latest/download/Custom-Screen-1.5.dmg).
 2. Open the DMG, drag Custom Screen into Applications and launch it.
-3. Drop a local video onto a display, or click the add button.
-4. If the screen saver isn't applied yet, use **Set up** in the app and choose **Custom Screen** in macOS screen saver settings for the intended display. The app guides you through this one-time step.
-5. Check the indicator, then test the system screen saver. The in-app Preview button is a separate preview.
+3. Drop a local video onto the display you want to customize. Click the orange **Set up** button on that display if its system screen saver has not been configured.
+
+<div align="center">
+  <img src="media/setup/add-video.png" alt="Custom Screen: video added, setup needed, orange Set up button" width="480">
+</div>
+
+### One-time macOS setup (macOS 26 and 27)
+
+**Step 1.** In System Settings, open **Wallpaper** and click **Screen Saver…**. If prompted, select the display you are setting up.
+
+<div align="center">
+  <img src="https://media.idownloadblog.com/wp-content/uploads/2025/11/Screen-Saver-settings-in-macOS-Tahoe.jpg" alt="Wallpaper settings with Screen Saver button highlighted" width="640">
+</div>
+
+**Step 2.** Select **Custom** instead of Automatic.
+
+<div align="center">
+  <img src="https://media.idownloadblog.com/wp-content/uploads/2025/11/Use-custom-screen-saver-in-macOS-Tahoe.jpg" alt="Select Custom in the Screen Saver settings sheet" width="640">
+</div>
+
+**Step 3.** Scroll to the bottom, find **Other**, and click **Show All** if needed.
+
+<div align="center">
+  <img src="https://media.idownloadblog.com/wp-content/uploads/2025/11/Other-screen-savers-on-Mac.jpg" alt="Other screen savers category and Show All link in macOS" width="640">
+</div>
+
+**Step 4.** Find **Custom Screen** in the expanded Other category, select it, then click **Done**.
+
+<div align="center">
+  <img src="media/setup/other-custom-screen.svg" alt="Illustration of the Other category with the actual Custom Screen icon selected and the Done button" width="640">
+  <p><sub>Illustrated final step; the exact ordering of screen savers varies.</sub></p>
+</div>
+
+Return to Custom Screen. The setup check should complete; test the screen saver using the app or macOS lock screen. Repeat for other displays if necessary.
+
+On macOS 14 Sonoma or 15 Sequoia, use **System Settings → Screen Saver → Other → Custom Screen** instead.
+
+<sub>System Settings screenshots: <a href="https://www.idownloadblog.com/2023/06/02/how-to-set-screen-saver-mac/">iDownloadBlog</a>. See also <a href="https://support.apple.com/guide/mac-help/mchl4b68853d/mac">Apple’s Mac User Guide</a>. The final image is an original illustration using the app’s actual installed icon.</sub>
 
 **Compatibility:** macOS 14 Sonoma or later; universal build for Apple Silicon and Intel.
 
 **First launch:** this release is not notarized by Apple, so macOS can warn or refuse to open it. Download only from this official repository. See [Apple's guidance on safely opening apps](https://support.apple.com/en-us/102445). The optional Lock Screen action may request Accessibility permission; ordinary video assignment does not require that permission.
 
 <details>
-<summary>Verify the official 1.5 (58) installer (SHA-256)</summary>
+<summary>Verify the official 1.5 (88) installer (SHA-256)</summary>
 
 ```
-19ba38263ed3eec183e623f05789cf6031f16b07a18b3a60ff8d898addc5e881
+a36564ed6d4446b021bfa323a7d533a2aa6a99587fe3b286b64d1048672cfe37
 ```
 
-The checksum is for the DMG asset in release v1.5-b58.
+The checksum is for the DMG asset in [release v1.5-b88](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/tag/v1.5-b88).
 
 </details>
 
@@ -74,7 +109,21 @@ This repository contains public downloads and update metadata. It does not publi
 
 [**↓ Скачать для Mac**](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/latest)
 
-Требуется macOS 14 или новее. Поддерживаются Apple Silicon и Intel. Установите приложение из DMG, добавьте видео и пройдите подсказку по системной настройке заставки. При первом запуске macOS может предупредить об отсутствии нотариализации Apple. Скачивайте программу только из этого репозитория.
+Требуется macOS 14 или новее. Поддерживаются Apple Silicon и Intel. При первом запуске macOS может предупредить об отсутствии нотариализации Apple. Скачивайте программу только из этого репозитория.
+
+### Как настроить заставку
+
+1. Откройте скачанный DMG и перенесите Custom Screen в «Программы».
+2. Запустите приложение, перетащите видео на нужный монитор и нажмите оранжевую кнопку «Настроить».
+3. В macOS 26 и 27: откройте «Системные настройки» → «Обои» → «Заставка…».
+4. Выберите «Настроить» (Custom), прокрутите список вниз до «Другое» и при необходимости нажмите «Показать все».
+5. Выберите Custom Screen и нажмите «Готово». Вернитесь в приложение: галочка подтверждает настройку. Для других мониторов при необходимости повторите действия.
+
+<div align="center">
+  <img src="media/setup/other-custom-screen.svg" alt="Иллюстрация: Custom Screen в разделе Другое и кнопка Готово" width="640">
+</div>
+
+На macOS 14 Sonoma и 15 Sequoia откройте «Системные настройки» → «Заставка» → «Другое» → Custom Screen. [Все этапы со скриншотами выше](#one-time-macos-setup-macos-26-and-27).
 
 **Поддержать автора.** Custom Screen бесплатен; если вам нравится приложение, можно добровольно поддержать его развитие.
 
