@@ -78,10 +78,10 @@ On macOS 14 Sonoma or 15 Sequoia, use **System Settings → Screen Saver → Oth
 <summary>Verify the official 1.5 (88) installer (SHA-256)</summary>
 
 ```
-e5708eda72112a2e1b4380dd91164834dba7a23508f9905eb07c35579193658c
+103a3e33462f9723bf8083201ee4e2854bfa49fa1c4f96e52822abd41bfa2c2b
 ```
 
-The checksum is for the DMG asset in [release v1.5-b89](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/tag/v1.5-b89).
+The checksum is for the DMG asset in [release v1.5-b90](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/tag/v1.5-b90).
 
 </details>
 
