@@ -78,18 +78,18 @@ On macOS 14 Sonoma or 15 Sequoia, use **System Settings → Screen Saver → Oth
 <summary>Verify the official 1.5 (88) installer (SHA-256)</summary>
 
 ```
-a36564ed6d4446b021bfa323a7d533a2aa6a99587fe3b286b64d1048672cfe37
+e5708eda72112a2e1b4380dd91164834dba7a23508f9905eb07c35579193658c
 ```
 
-The checksum is for the DMG asset in [release v1.5-b88](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/tag/v1.5-b88).
+The checksum is for the DMG asset in [release v1.5-b89](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/releases/tag/v1.5-b89).
 
 </details>
 
 ## Support the creator
 
-Custom Screen is free. If you enjoy it, you can optionally leave a one-time donation to help Pavel keep developing it.
+Custom Screen is free. If you enjoy it, you can optionally support Pavel and help him keep developing it.
 
-❤️ [Boosty](https://boosty.to/pavelpolyakov/donate) · [DonationAlerts](https://www.donationalerts.com/r/pavelpolyakov)
+❤️ [Boosty](https://boosty.to/pavelpolyakov/donate) · [DonationAlerts](https://www.donationalerts.com/r/pavelpolyakov) · [Patreon](https://www.patreon.com/c/PAVELPOLYAKOV)
 
 ## Feedback
 
@@ -127,7 +127,7 @@ This repository contains public downloads and update metadata. It does not publi
 
 **Поддержать автора.** Custom Screen бесплатен; если вам нравится приложение, можно добровольно поддержать его развитие.
 
-❤️ [Boosty](https://boosty.to/pavelpolyakov/donate) · [DonationAlerts](https://www.donationalerts.com/r/pavelpolyakov)
+❤️ [Boosty](https://boosty.to/pavelpolyakov/donate) · [DonationAlerts](https://www.donationalerts.com/r/pavelpolyakov) · [Patreon](https://www.patreon.com/c/PAVELPOLYAKOV)
 
 [Сообщить об ошибке или предложить идею](https://github.com/gamerpaveltut-cmyk/custom-screen-updates/issues)
 
